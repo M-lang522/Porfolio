@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Bin Sajjad | Prodigy Developer</title>
+    <meta name="description" content="12-year-old developer with 3+ years experience in UI/UX, Web Development, and Fine Tuning" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- ============================================ -->
+    <!-- SECTION 1: HERO                              -->
+    <!-- ============================================ -->
+    <section id="hero">
+        <canvas id="particlesCanvas"></canvas>
+        
+        <nav class="glass-nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <span class="logo-icon">◈</span>
+                    <span class="logo-text">MuhammadBinSajjad</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Let's Talk</button>
+                <div class="hamburger">☰</div>
+            </div>
+        </nav>
+
+        <div class="hero-content">
+            <span class="floating-tag">✦ "Building Tomorrow's Code Today" ✦</span>
+            
+            <h1 class="hero-title">
+                <span class="gradient-text">MUHAMMAD BIN</span><br />
+                <span class="gradient-text">SAJJAD</span>
+                <span class="age-badge">12 Years Old</span>
+            </h1>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="3">0</span>
+                    <span class="stat-label">+ Years Experience</span>
+                </div>
+                <div class="stat-divider">│</div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-label">+ Projects</span>
+                </div>
+                <div class="stat-divider">│</div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="10">0</span>
+                    <span class="stat-label">+ Happy Clients</span>
+                </div>
+            </div>
+
+            <div class="skill-chips">
+                <span class="chip">🎨 UI/UX Designer</span>
+                <span class="chip">💻 Web Dev Expert</span>
+                <span class="chip">🧠 Fine Tuning Specialist</span>
+                <span class="chip">⚡ Full Stack Developer</span>
+                <span class="chip">🚀 Application Architect</span>
+            </div>
+
+            <div class="hero-cta">
+                <a href="#projects" class="btn-primary">View My Work ↓</a>
+                <a href="#contact" class="btn-secondary">Let's Talk →</a>
+            </div>
+        </div>
+
+        <div class="floating-orbs">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+            <div class="orb orb-4"></div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 2: ABOUT ME                          -->
+    <!-- ============================================ -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">🧑‍💻 About Me</h2>
+            <div class="section-subtitle">The story behind the prodigy</div>
+            
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="profile-frame">
+                        <div class="profile-placeholder">
+                            <span class="emoji-big">🚀</span>
+                            <span class="profile-name">MB</span>
+                        </div>
+                        <div class="experience-badge">3+ Years</div>
+                        <div class="age-badge-about">12 Years Old</div>
+                    </div>
+                </div>
+                
+                <div class="about-text">
+                    <div class="typewriter-container">
+                        <p id="typewriter-text"></p>
+                    </div>
+                    
+                    <div class="mission-vision">
+                        <div class="mission-item">
+                            <span class="mission-icon">🚀</span>
+                            <span><strong>Mission:</strong> Make tech accessible for everyone</span>
+                        </div>
+                        <div class="mission-item">
+                            <span class="mission-icon">💡</span>
+                            <span><strong>Passion:</strong> Clean code, great UX</span>
+                        </div>
+                        <div class="mission-item">
+                            <span class="mission-icon">🎯</span>
+                            <span><strong>Goal:</strong> Build products that change lives</span>
+                        </div>
+                        <div class="mission-item">
+                            <span class="mission-icon">🌟</span>
+                            <span><strong>Belief:</strong> Age is just a number in tech</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-bars">
+                <div class="skill-bar-item">
+                    <span class="skill-name">🎨 UI/UX Design</span>
+                    <div class="skill-bar-track">
+                        <div class="skill-bar-fill" data-width="90">
+                            <span class="skill-percent">90%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-bar-item">
+                    <span class="skill-name">💻 Web Development</span>
+                    <div class="skill-bar-track">
+                        <div class="skill-bar-fill" data-width="85">
+                            <span class="skill-percent">85%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-bar-item">
+                    <span class="skill-name">🧠 Python & Backend</span>
+                    <div class="skill-bar-track">
+                        <div class="skill-bar-fill" data-width="70">
+                            <span class="skill-percent">70%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-bar-item">
+                    <span class="skill-name">🤖 AI Fine Tuning</span>
+                    <div class="skill-bar-track">
+                        <div class="skill-bar-fill" data-width="65">
+                            <span class="skill-percent">65%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-bar-item">
+                    <span class="skill-name">📱 Mobile Development</span>
+                    <div class="skill-bar-track">
+                        <div class="skill-bar-fill" data-width="60">
+                            <span class="skill-percent">60%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item" data-year="2023">
+                    <span class="timeline-dot"></span>
+                    <span class="timeline-label">Started Coding</span>
+                    <span class="timeline-desc">Age 9 - First HTML page</span>
+                </div>
+                <div class="timeline-item" data-year="2024">
+                    <span class="timeline-dot"></span>
+                    <span class="timeline-label">First Client</span>
+                    <span class="timeline-desc">Built a portfolio website</span>
+                </div>
+                <div class="timeline-item" data-year="2025">
+                    <span class="timeline-dot"></span>
+                    <span class="timeline-label">10+ Projects</span>
+                    <span class="timeline-desc">UI/UX & Web apps</span>
+                </div>
+                <div class="timeline-item" data-year="2026">
+                    <span class="timeline-dot"></span>
+                    <span class="timeline-label">AI Expert</span>
+                    <span class="timeline-desc">Fine Tuning & LLMs</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 3: SKILLS                           -->
+    <!-- ============================================ -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">🛠️ My Tech Stack</h2>
+            <div class="section-subtitle">The tools I master</div>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>🎨 Design</h3>
+                    <ul>
+                        <li>Figma</li>
+                        <li>Adobe XD</li>
+                        <li>Sketch</li>
+                        <li>Framer</li>
+                        <li>Adobe Photoshop</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>💻 Frontend</h3>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>React.js</li>
+                        <li>Tailwind CSS</li>
+                        <li>Bootstrap</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>⚙️ Backend</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>Django</li>
+                        <li>Flask</li>
+                        <li>FastAPI</li>
+                        <li>Node.js</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>🤖 AI/ML</h3>
+                    <ul>
+                        <li>Fine Tuning</li>
+                        <li>Transformers</li>
+                        <li>LangChain</li>
+                        <li>OpenAI API</li>
+                        <li>Hugging Face</li>
+                        <li>TensorFlow</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>📱 Mobile</h3>
+                    <ul>
+                        <li>React Native</li>
+                        <li>Flutter</li>
+                        <li>Ionic</li>
+                        <li>PWA</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>🔧 Tools</h3>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                        <li>Docker</li>
+                        <li>Postman</li>
+                        <li>Figma</li>
+                        <li>Linux CLI</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="top-skills">
+                <h3>🔥 Top 5 Technologies</h3>
+                <div class="top-skills-grid">
+                    <div class="top-skill-card" data-skill="HTML5">
+                        <span class="skill-icon">🌐</span>
+                        <span class="skill-name-top">HTML5</span>
+                        <div class="skill-stars">⭐⭐⭐</div>
+                        <div class="skill-level">Expert</div>
+                    </div>
+                    <div class="top-skill-card" data-skill="CSS3">
+                        <span class="skill-icon">🎨</span>
+                        <span class="skill-name-top">CSS3</span>
+                        <div class="skill-stars">⭐⭐⭐</div>
+                        <div class="skill-level">Expert</div>
+                    </div>
+                    <div class="top-skill-card" data-skill="Python">
+                        <span class="skill-icon">🐍</span>
+                        <span class="skill-name-top">Python</span>
+                        <div class="skill-stars">⭐⭐</div>
+                        <div class="skill-level">Advanced</div>
+                    </div>
+                    <div class="top-skill-card" data-skill="Figma">
+                        <span class="skill-icon">🎯</span>
+                        <span class="skill-name-top">Figma</span>
+                        <div class="skill-stars">⭐⭐⭐</div>
+                        <div class="skill-level">Expert</div>
+                    </div>
+                    <div class="top-skill-card" data-skill="React">
+                        <span class="skill-icon">⚛️</span>
+                        <span class="skill-name-top">React</span>
+                        <div class="skill-stars">⭐⭐</div>
+                        <div class="skill-level">Intermediate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 4: PROJECTS                         -->
+    <!-- ============================================ -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">🏆 Featured Projects</h2>
+            <div class="section-subtitle">Some of my best work</div>
+            
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="uiux">UI/UX</button>
+                <button class="filter-btn" data-filter="ai">AI</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card" data-category="ai">
+                    <div class="project-thumbnail">
+                        <div class="thumbnail-placeholder">🤖</div>
+                        <span class="live-badge">● Live</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI ChatBot Platform</h3>
+                        <p>Fine-tuned GPT-3.5 for educational purposes. Served 5k+ students.</p>
+                        <div class="project-tags">
+                            <span>#AI</span>
+                            <span>#Python</span>
+                            <span>#FineTune</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>⭐ 4.8/5</span>
+                            <span>💬 23 Reviews</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-thumbnail">
+                        <div class="thumbnail-placeholder">🛒</div>
+                        <span class="live-badge">● Live</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-featured online store with payment integration and admin dashboard.</p>
+                        <div class="project-tags">
+                            <span>#React</span>
+                            <span>#Django</span>
+                            <span>#Stripe</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>⭐ 4.9/5</span>
+                            <span>💬 45 Reviews</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="uiux">
+                    <div class="project-thumbnail">
+                        <div class="thumbnail-placeholder">🎨</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Portfolio Template Pro</h3>
+                        <p>Professional portfolio template with dark mode and smooth animations.</p>
+                        <div class="project-tags">
+                            <span>#Figma</span>
+                            <span>#HTML/CSS</span>
+                            <span>#JS</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>⭐ 4.7/5</span>
+                            <span>💬 18 Reviews</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="mobile">
+                    <div class="project-thumbnail">
+                        <div class="thumbnail-placeholder">📱</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Fitness Tracker App</h3>
+                        <p>React Native app with real-time workout tracking and social features.</p>
+                        <div class="project-tags">
+                            <span>#ReactNative</span>
+                            <span>#Firebase</span>
+                            <span>#Mobile</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>⭐ 4.6/5</span>
+                            <span>💬 12 Reviews</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-thumbnail">
+                        <div class="thumbnail-placeholder">📊</div>
+                        <span class="live-badge">● Live</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Analytics Dashboard</h3>
+                        <p>Real-time analytics dashboard with charts, metrics, and reporting.</p>
+                        <div class="project-tags">
+                            <span>#React</span>
+                            <span>#D3.js</span>
+                            <span>#API</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>⭐ 4.8/5</span>
+                            <span>💬 31 Reviews</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="ai">
+                    <div class="project-thumbnail">
+                        <div class="thumbnail-placeholder">🧠</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Text Summarizer AI</h3>
+                        <p>Fine-tuned BERT model for text summarization. Used by researchers.</p>
+                        <div class="project-tags">
+                            <span>#AI</span>
+                            <span>#BERT</span>
+                            <span>#NLP</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>⭐ 4.9/5</span>
+                            <span>💬 27 Reviews</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 5: STATS & ACHIEVEMENTS             -->
+    <!-- ============================================ -->
+    <section id="stats" class="section">
+        <div class="container">
+            <h2 class="section-title">📈 Impact by the Numbers</h2>
+            <div class="section-subtitle">What I've accomplished</div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-card-icon">🎯</div>
+                    <div class="stat-card-number" data-target="50">0</div>
+                    <div class="stat-card-label">Projects Built</div>
+                    <div class="stat-card-desc">In just 3 years</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-icon">👥</div>
+                    <div class="stat-card-number" data-target="10">0</div>
+                    <div class="stat-card-label">Happy Clients</div>
+                    <div class="stat-card-desc">Across 5 countries</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-icon">⭐</div>
+                    <div class="stat-card-number" data-target="4.9">0</div>
+                    <div class="stat-card-label">Average Rating</div>
+                    <div class="stat-card-desc">Out of 5.0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-icon">🏆</div>
+                    <div class="stat-card-number" data-target="3">0</div>
+                    <div class="stat-card-label">Awards Won</div>
+                    <div class="stat-card-desc">In 2025 alone</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-icon">🚀</div>
+                    <div class="stat-card-number" data-target="2">0</div>
+                    <div class="stat-card-label">Startups</div>
+                    <div class="stat-card-desc">Founded & scaled</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card-icon">📚</div>
+                    <div class="stat-card-number" data-target="100">0</div>
+                    <div class="stat-card-label">+ Students</div>
+                    <div class="stat-card-desc">Taught coding</div>
+                </div>
+            </div>
+
+            <div class="achievement-badges">
+                <h3>🏅 Certifications & Achievements</h3>
+                <div class="badges-grid">
+                    <div class="badge-item">
+                        <span class="badge-icon">🥇</span>
+                        <span class="badge-name">Python Expert</span>
+                        <span class="badge-year">2025</span>
+                    </div>
+                    <div class="badge-item">
+                        <span class="badge-icon">🥈</span>
+                        <span class="badge-name">UI/UX Master</span>
+                        <span class="badge-year">2025</span>
+                    </div>
+                    <div class="badge-item">
+                        <span class="badge-icon">🥉</span>
+                        <span class="badge-name">AI Specialist</span>
+                        <span class="badge-year">2024</span>
+                    </div>
+                    <div class="badge-item">
+                        <span class="badge-icon">🏅</span>
+                        <span class="badge-name">Full Stack Dev</span>
+                        <span class="badge-year">2025</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SECTION 6: CONTACT                          -->
+    <!-- ============================================ -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">📬 Let's Build Something Amazing</h2>
+            <div class="section-subtitle">Ready to create the future together?</div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <span>yessmartyxyt@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <span>+92 333 3436797</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🌐</span>
+                        <span>muhammad-ai.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🐦</span>
+                        <span>@muhammadbin</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💼</span>
+                        <span>linkedin.com/in/MuhammadBinSajjad</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🐙</span>
+                        <span>github.com/muhammadbin</span>
+                    </div>
+
+                    <div class="availability">
+                        <h4>Available For</h4>
+                        <div class="availability-tags">
+                            <span class="avail-tag active">🚀 Freelance</span>
+                            <span class="avail-tag active">💼 Full-time</span>
+                            <span class="avail-tag active">🤝 Collaboration</span>
+                            <span class="avail-tag">📝 Mentoring</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" placeholder="john@example.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Project Inquiry" />
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-submit">
+                            <span class="btn-text">Send Message 🚀</span>
+                            <span class="btn-loader" style="display:none;">⏳</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- FOOTER                                      -->
+    <!-- ============================================ -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">◈</span>
+                    <span>Muhammad Bin Sajjad</span>
+                </div>
+                <div class="footer-text">
+                    ⚡ "Building the future, one line of code at a time"
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link">🐦</a>
+                    <a href="#" class="social-link">💼</a>
+                    <a href="#" class="social-link">🐙</a>
+                    <a href="#" class="social-link">📧</a>
+                </div>
+                <div class="footer-copy">
+                    Made by Muhammad Bin Sajjad | 2026
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="particles.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
